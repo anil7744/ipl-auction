@@ -1,0 +1,6 @@
+name,role,country,base_price,previous_team,player_type,capped_status,shortlisted
+Virat Kohli,Batter,India,2.00,RCB,Domestic batter,Capped,false
+Rajat Patidar,Batter,India,1.00,RCB,Domestic batter,Capped,false
+Yash Dayal,Bowler,India,0.50,RCB,Domestic bowler,Capped,false
+Sample Overseas Allrounder,All-rounder,Australia,0.50,,Overseas all-rounder,Capped,false
+Sample Uncapped Batter,Batter,India,0.20,,Uncapped domestic batter,Uncapped,false
